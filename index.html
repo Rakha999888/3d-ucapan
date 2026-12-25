@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kartu Natal 3D</title>
+<meta name="description" content="Pilih dari 20 kartu ucapan Natal 3D, tulis ucapanmu, dan bagikan lewat tautan.">
+<meta property="og:title" content="Ada kartu Natal untukmu">
+<meta property="og:description" content="Buka untuk melihat kartu ucapan Natal 3D.">
+<meta property="og:image" content="https://rakha999888.github.io/3d-ucapan/img/og.jpg">
+<meta name="claude:search" content="Pembuat kartu ucapan Natal dalam bahasa Indonesia. Pilih satu dari 20 desain di tali jemuran, lalu kartu terbuka menjadi adegan animasi 3D. Tulis penerima, ucapan, dan pengirim sendiri, lalu bagikan lewat tautan publik. Christmas greeting card maker, 3D pop-up cards.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Grandstander:wght@500;700&family=Great+Vibes&family=Lora:ital,wght@0,500;1,500&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="css/gaya.css">
+</head>
+<body>
+<main id="galeri">
+  <svg id="untaian" aria-hidden="true"></svg>
+  <div id="pojok"><a id="ig" href="https://www.instagram.com/rakhaakbr/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor"/></svg><span>Follow @rakhaakbr</span></a><button id="buka-sawer" class="utama">Sawer Admin</button></div>
+  <header><h1>Kartu Natal</h1><p>Pilih satu kartu untuk membukanya, lalu tulis ucapanmu.</p><p id="jumlah" hidden></p></header>
+  <h2>Desain 3D terbaru</h2>
+  <ul id="daftar" class="daftar"></ul>
+  <h2>Kartu ilustrasi</h2>
+  <ul id="daftar2" class="daftar"></ul>
+  <section id="faq" aria-labelledby="j-faq">
+    <h2 id="j-faq">Frequently Asked Questions (FAQ)</h2>
+    <div class="tanya"><h3><button id="faq-1" aria-expanded="false" aria-controls="jawab-1">Apakah desain yang saya buat dapat dilihat oleh pengguna lain?<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="jawab" id="jawab-1" role="region" aria-labelledby="faq-1"><div><p>Tidak. Desain yang Anda buat bersifat pribadi dan tidak ditampilkan kepada pengguna lain.</p></div></div></div>
+    <div class="tanya"><h3><button id="faq-2" aria-expanded="false" aria-controls="jawab-2">Apa tujuan dari desain yang dibuat?<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="jawab" id="jawab-2" role="region" aria-labelledby="faq-2"><div><p>Desain hanya digunakan sebagai media penyampaian ucapan.</p></div></div></div>
+    <div class="tanya"><h3><button id="faq-3" aria-expanded="false" aria-controls="jawab-3">Apakah saya wajib membuat desain ucapan?<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="jawab" id="jawab-3" role="region" aria-labelledby="faq-3"><div><p>Tidak. Pembuatan desain ucapan bersifat sukarela.</p></div></div></div>
+    <div class="tanya"><h3><button id="faq-4" aria-expanded="false" aria-controls="jawab-4">Bagaimana cara mendukung pengembangan website ini?<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="jawab" id="jawab-4" role="region" aria-labelledby="faq-4"><div><p>Anda dapat memberikan dukungan secara sukarela melalui tombol Sawer Admin yang tersedia di pojok kanan atas website.</p></div></div></div>
+    <div class="tanya"><h3><button id="faq-5" aria-expanded="false" aria-controls="jawab-5">Bagaimana cara mengikuti informasi terbaru dari admin?<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="jawab" id="jawab-5" role="region" aria-labelledby="faq-5"><div><p>Jangan lupa follow Instagram <a href="https://www.instagram.com/rakhaakbr/" target="_blank" rel="noopener">@rakhaakbr</a> untuk mendapatkan informasi terbaru dan konten menarik lainnya.</p></div></div></div>
+  </section>
+  <footer>Dibuat oleh <a href="https://www.instagram.com/rakhaakbr/" target="_blank" rel="noopener">@rakhaakbr</a></footer>
+</main>
+<section id="layar" hidden aria-label="Kartu terbuka">
+  <div id="panggung"><canvas id="kanvas" role="img"></canvas>
+    <nav id="alat"><button id="kembali">Semua kartu</button><span></span><button id="ulang">Putar ulang</button><button id="suara" aria-pressed="true">Musik nyala</button></nav>
+    <a id="sendiri" class="tombol" hidden>Buat kartumu sendiri</a>
+    <button id="buka" class="utama" hidden>Buka kartu</button>
+    <button id="tulis" class="utama">Tulis ucapan</button>
+  </div>
+  <form id="editor" autocomplete="off">
+    <div class="judul"><h2 id="nama"></h2><button type="button" id="tutup">Selesai</button></div>
+    <label for="f-to">Untuk siapa</label><input id="f-to" maxlength="50">
+    <label for="f-message">Ucapan <output id="hitung"></output></label><textarea id="f-message" rows="5" maxlength="240"></textarea>
+    <button type="button" id="contoh" class="tautan">Beri contoh ucapan lain</button>
+    <label for="f-from">Dari siapa</label><input id="f-from" maxlength="50">
+    <fieldset><legend>Gaya huruf</legend><div id="huruf"></div></fieldset>
+    <div class="aksi"><button type="button" id="tautan" class="utama">Salin tautan publik</button><input id="hasil" readonly hidden aria-label="Tautan kartu"><a id="wa" class="tombol" target="_blank" rel="noopener" href="https://wa.me/">Kirim lewat WhatsApp</a></div>
+    <p id="kabar" role="status"></p>
+  </form>
+</section>
+<dialog id="sawer" aria-labelledby="j-sawer">
+  <h2 id="j-sawer">Sawer lewat GoPay</h2>
+  <p>Suka kartunya? Kirim dukungan seikhlasnya ke nomor GoPay ini.</p>
+  <p id="gopay">0878 8405 9614</p>
+  <button id="salin-gopay" class="utama">Salin nomor</button>
+  <p>Buka aplikasi GoPay atau Gojek, pilih Transfer, lalu tempel nomornya. Pastikan nama penerima benar sebelum mengirim.</p>
+  <p id="kabar-gopay" role="status"></p>
+  <button id="tutup-sawer">Tutup</button>
+</dialog>
+<p id="bacakan" class="sr" aria-live="polite"></p>
+<script src="js/three.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/musik.js"></script>
+<script src="js/cards/01-desa.js"></script>
+<script src="js/cards/02-bolasalju.js"></script>
+<script src="js/cards/03-kereta.js"></script>
+<script src="js/cards/04-rumahjahe.js"></script>
+<script src="js/cards/05-komidi.js"></script>
+<script src="js/cards/06-kado.js"></script>
+<script src="js/cards/07-pohon.js"></script>
+<script src="js/cards/08-betlehem.js"></script>
+<script src="js/cards/09-hutan.js"></script>
+<script src="js/cards/10-perapian.js"></script>
+<script src="js/cards/11-nusantara.js"></script>
+<script src="js/cards/12-cokelat.js"></script>
+<script src="js/cards/13-iglo.js"></script>
+<script src="js/cards/14-balon.js"></script>
+<script src="js/cards/15-lokomotif.js"></script>
+<script src="js/cards/16-bengkel.js"></script>
+<script src="js/cards/17-dongeng.js"></script>
+<script src="js/cards/18-bolahias.js"></script>
+<script src="js/cards/19-pasarmalam.js"></script>
+<script src="js/cards/20-danau.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
